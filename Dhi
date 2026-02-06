@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>💘 Dhimahi, will you be my Valentine?</title>
+  <title>💘 Dhi, will you be my Valentine?</title>
 
   <style>
     :root {
@@ -129,7 +129,7 @@
 
     <div class="success" id="success">
       <h2>YAYYYYY 💕</h2>
-      <p>Dhimahi, you are officially my Valentine.</p>
+      <p>Princess, you are officially my Valentine.</p>
       <p style="margin:0; font-weight:700;">I’m so lucky to have you 🥰</p>
     </div>
 
@@ -138,18 +138,18 @@
 
   <script>
     const sillyPrompts = [
-      "Dhimahi… are you sure? 🥺",
-      "Like REALLY sure, Dhimahi??",
+      "Babu… are you sure? 🥺",
+      "Like REALLY sure, Babu??",
       "What if I ask nicely 🥹",
       "Okay but imagine us as Valentines 💖",
-      "Dhimahi please reconsider, my heart is fragile 😔",
+      "babu please reconsider, Handle with care, I am a fragile 😔",
       "What if I promised snacks and hugs 🍫🤗",
-      "The 'No' button is lying, Dhimahi 😌",
+      "Princess Plis 😌",
       "Just say yes and see what happens 👀✨",
-      "Be honest… you meant YES, right Dhimahi? 😇",
+      "Plijj babyyyyy? 😇",
       "This is your final answer? No pressure 😏",
-      "Dhimahi… my Valentine-shaped heart is waiting 💘",
-      "Okay okay okay… last chance 🥹💖"
+      "Babu… my Valentine-shaped heart is waiting 💘",
+      "Okay okay okay… last chance, just say YESSS ALREADY 🥹💖"
     ];
 
     const questionEl = document.getElementById("question");
